@@ -3,6 +3,9 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
+base: process.env.GITHUB_ACTIONS
+  ? "/spacecraft-telemetry-anomaly-detection/"
+  : "/",
   plugins: [react(), tailwindcss()],
   server: {
     port: 5173,
