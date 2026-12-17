@@ -1,0 +1,154 @@
+{
+  "generated_at_utc": "2026-12-14T18:49:14.934927+00:00",
+  "training_config": {
+    "sequence_length": 50,
+    "stride": 1,
+    "hidden_dim": 32,
+    "latent_dim": 16,
+    "num_layers": 1,
+    "dropout": 0.0,
+    "batch_size": 64,
+    "epochs": 12,
+    "lr": 0.001,
+    "grad_clip": 1.0,
+    "patience": 3,
+    "val_fraction": 0.15,
+    "seed": 42
+  },
+  "calibration_config": {
+    "method": "robust_mad",
+    "mad_k": 4.0,
+    "score_mode": "target_col"
+  },
+  "total_train_sec": 126.8904,
+  "total_infer_sec": 6.4417,
+  "overall": {
+    "num_channels": 8,
+    "pointwise_micro": {
+      "tp": 1853,
+      "fp": 6546,
+      "tn": 32815,
+      "fn": 2944,
+      "precision": 0.22062150255982854,
+      "recall": 0.38628309360016677,
+      "f1": 0.28084267959987874,
+      "specificity": 0.8336932496633723,
+      "fpr": 0.16630675033662762,
+      "evaluated_timesteps": 44158
+    },
+    "pointwise_macro": {
+      "precision": 0.25674626366031106,
+      "recall": 0.3908386727844585,
+      "f1": 0.19887651270778212,
+      "specificity": 0.8386614134435784,
+      "fpr": 0.16133858655642164
+    },
+    "event_micro": {
+      "gt_events": 13,
+      "pred_events": 2346,
+      "detected_gt_events": 12,
+      "matched_pred_events": 209,
+      "false_alarm_events": 2137,
+      "event_detection_rate": 0.9230769230769231,
+      "event_precision": 0.08908780903665814,
+      "event_recall": 0.9230769230769231,
+      "event_f1": 0.16249311607113934,
+      "mean_detection_delay": 21.0,
+      "false_alarms_per_1k_steps": 48.39440192037683
+    },
+    "event_macro": {
+      "event_detection_rate": 0.875,
+      "event_precision": 0.25422925845685207,
+      "event_recall": 0.875,
+      "event_f1": 0.3246588332513328,
+      "mean_detection_delay": 21.0,
+      "false_alarms_per_1k_steps": 37.401553583194485
+    }
+  },
+  "smap": {
+    "num_channels": 4,
+    "pointwise_micro": {
+      "tp": 1517,
+      "fp": 5063,
+      "tn": 24515,
+      "fn": 1466,
+      "precision": 0.23054711246200607,
+      "recall": 0.5085484411666108,
+      "f1": 0.3172644567604308,
+      "specificity": 0.8288254783961052,
+      "fpr": 0.1711745216038948,
+      "evaluated_timesteps": 32561
+    },
+    "pointwise_macro": {
+      "precision": 0.17123071862851091,
+      "recall": 0.4279410931277617,
+      "f1": 0.23323031016356455,
+      "specificity": 0.8261310805006181,
+      "fpr": 0.17386891949938185
+    },
+    "event_micro": {
+      "gt_events": 7,
+      "pred_events": 2014,
+      "detected_gt_events": 7,
+      "matched_pred_events": 153,
+      "false_alarm_events": 1861,
+      "event_detection_rate": 1.0,
+      "event_precision": 0.0759682224428997,
+      "event_recall": 1.0,
+      "event_f1": 0.14120904476234425,
+      "mean_detection_delay": 24.0,
+      "false_alarms_per_1k_steps": 57.15426430392187
+    },
+    "event_macro": {
+      "event_detection_rate": 1.0,
+      "event_precision": 0.09242508226324825,
+      "event_recall": 1.0,
+      "event_f1": 0.1621549162850851,
+      "mean_detection_delay": 24.0,
+      "false_alarms_per_1k_steps": 61.07800976541563
+    }
+  },
+  "msl": {
+    "num_channels": 4,
+    "pointwise_micro": {
+      "tp": 336,
+      "fp": 1483,
+      "tn": 8300,
+      "fn": 1478,
+      "precision": 0.18471687740516768,
+      "recall": 0.185226019845645,
+      "f1": 0.18497109826589597,
+      "specificity": 0.8484105080241234,
+      "fpr": 0.1515894919758765,
+      "evaluated_timesteps": 11597
+    },
+    "pointwise_macro": {
+      "precision": 0.34226180869211115,
+      "recall": 0.3537362524411553,
+      "f1": 0.16452271525199966,
+      "specificity": 0.8511917463865385,
+      "fpr": 0.14880825361346145
+    },
+    "event_micro": {
+      "gt_events": 6,
+      "pred_events": 332,
+      "detected_gt_events": 5,
+      "matched_pred_events": 56,
+      "false_alarm_events": 276,
+      "event_detection_rate": 0.8333333333333334,
+      "event_precision": 0.1686746987951807,
+      "event_recall": 0.8333333333333334,
+      "event_f1": 0.280561122244489,
+      "mean_detection_delay": 17.0,
+      "false_alarms_per_1k_steps": 23.799258428904025
+    },
+    "event_macro": {
+      "event_detection_rate": 0.75,
+      "event_precision": 0.41603343465045595,
+      "event_recall": 0.75,
+      "event_f1": 0.4871627502175805,
+      "mean_detection_delay": 17.0,
+      "false_alarms_per_1k_steps": 13.725097400973343
+    }
+  }
+}

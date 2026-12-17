@@ -1,0 +1,22 @@
+{
+  "evaluated_channels": 2,
+  "results_csv": "reports\\batch_eval\\batch_results.csv",
+  "models": [
+    "zscore_robust",
+    "isolation_forest"
+  ],
+  "sample_row": {
+    "gt_events": 1,
+    "pred_events": 1376,
+    "detected_gt_events": 1,
+    "matched_pred_events": 38,
+    "false_alarm_events": 1338,
+    "event_detection_rate": 1.0,
+    "event_precision": 0.027616279069767442,
+    "event_recall": 1.0,
+    "event_f1": 0.05374823196605375,
+    "mean_detection_delay": 0.0,
+    "false_alarms_per_1k_steps": 182.5126176510708,
+    "evaluated_timesteps": 7331
+  }
+}

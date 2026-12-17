@@ -1,0 +1,23 @@
+# Optional Render Free Web Service blueprint for SPACECRAFT AI FastAPI backend.
+# Free-tier notes: ephemeral filesystem (SQLite resets on restart), 512 MB RAM
+# (set SPACECRAFT_MAX_CACHED_MODELS=1), and service sleeps after 15m inactivity.
+services:
+  - type: web
+    name: spacecraft-ai-api
+    runtime: python
+    plan: free
+    buildCommand: |
+      pip install --upgrade pip
+      pip install torch --index-url https://download.pytorch.org/whl/cpu
+      pip install .
+    startCommand: uvicorn spacecraft_ai.api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: SPACECRAFT_MAX_CACHED_MODELS
+        value: "1"
+      - key: SPACECRAFT_CORS_ORIGINS
+        sync: false
+      - key: SPACECRAFT_API_KEY
+        sync: false
