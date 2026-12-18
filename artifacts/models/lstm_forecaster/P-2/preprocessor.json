@@ -1,0 +1,16 @@
+{
+  "chan_id": "P-2",
+  "config": {
+    "scaler_method": "robust",
+    "scale_command_features": false,
+    "val_fraction": 0.15,
+    "eps": 1e-08
+  },
+  "n_features": 25,
+  "center": [
+    -0.9555559754371643
+  ],
+  "scale": [
+    0.0533333420753479
+  ]
+}

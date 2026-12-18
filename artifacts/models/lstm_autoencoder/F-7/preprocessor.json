@@ -1,0 +1,16 @@
+{
+  "chan_id": "F-7",
+  "config": {
+    "scaler_method": "robust",
+    "scale_command_features": false,
+    "val_fraction": 0.15,
+    "eps": 1e-08
+  },
+  "n_features": 55,
+  "center": [
+    -0.8928571343421936
+  ],
+  "scale": [
+    0.25
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "algorithm": "zscore",
+  "chan_id": "S-1",
+  "input_dim": 25,
+  "config": {
+    "variant": "robust",
+    "threshold": 3.0,
+    "target_col": 0,
+    "eps": 1e-08
+  },
+  "threshold": 40.346343994140625,
+  "center": -0.3521620035171509,
+  "scale": 0.03351386656165123
+}

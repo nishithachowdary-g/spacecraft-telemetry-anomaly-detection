@@ -1,0 +1,16 @@
+{
+  "chan_id": "E-1",
+  "config": {
+    "scaler_method": "robust",
+    "scale_command_features": false,
+    "val_fraction": 0.15,
+    "eps": 1e-08
+  },
+  "n_features": 25,
+  "center": [
+    -1.0
+  ],
+  "scale": [
+    0.813403844833374
+  ]
+}

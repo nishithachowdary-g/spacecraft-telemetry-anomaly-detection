@@ -1,0 +1,45 @@
+{
+  "chan_id": "F-7",
+  "input_dim": 55,
+  "config": {
+    "n_estimators": 100,
+    "contamination": "auto",
+    "max_samples": 256,
+    "random_state": 42,
+    "calibration_quantile": 0.99,
+    "feature_config": {
+      "windows": [
+        5,
+        20
+      ],
+      "lags": [
+        1,
+        5
+      ],
+      "target_col": 0,
+      "include_command_activity": true,
+      "drop_warmup": true,
+      "eps": 1e-06
+    }
+  },
+  "threshold": 0.6049728393554688,
+  "feature_names": [
+    "value",
+    "first_diff",
+    "abs_diff",
+    "rate_of_change",
+    "lag_1",
+    "lag_5",
+    "roll_mean_5",
+    "roll_std_5",
+    "roll_min_5",
+    "roll_max_5",
+    "roll_range_5",
+    "roll_mean_20",
+    "roll_std_20",
+    "roll_min_20",
+    "roll_max_20",
+    "roll_range_20",
+    "cmd_active_count"
+  ]
+}

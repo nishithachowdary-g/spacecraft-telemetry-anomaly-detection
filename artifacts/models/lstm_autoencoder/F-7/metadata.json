@@ -1,0 +1,70 @@
+{
+  "model_config": {
+    "input_dim": 55,
+    "hidden_dim": 32,
+    "latent_dim": 16,
+    "num_layers": 1,
+    "dropout": 0.0,
+    "sequence_length": 50
+  },
+  "metadata": {
+    "chan_id": "F-7",
+    "seed": 42,
+    "python_version": "3.12.10",
+    "torch_version": "2.15.0+cpu",
+    "training_config": {
+      "sequence_length": 50,
+      "stride": 1,
+      "hidden_dim": 32,
+      "latent_dim": 16,
+      "num_layers": 1,
+      "dropout": 0.0,
+      "batch_size": 64,
+      "epochs": 12,
+      "lr": 0.001,
+      "grad_clip": 1.0,
+      "patience": 3,
+      "val_fraction": 0.15,
+      "seed": 42
+    },
+    "preprocessing_config": {
+      "scaler_method": "robust",
+      "scale_command_features": false,
+      "val_fraction": 0.15,
+      "eps": 1e-08
+    },
+    "train_length": 2134,
+    "val_length": 377,
+    "best_epoch": 12,
+    "best_val_loss": 0.11970078781610582,
+    "duration_sec": 17.6187,
+    "train_losses": [
+      0.1351182083574702,
+      0.11132109735509474,
+      0.10963635310995207,
+      0.10823214244928292,
+      0.1062931417847137,
+      0.10535139004103572,
+      0.10513585760867852,
+      0.10398480016693508,
+      0.10376528197769924,
+      0.1030004645637471,
+      0.1024073285164593,
+      0.10205296999830708
+    ],
+    "val_losses": [
+      0.13524089862660663,
+      0.12431225762134646,
+      0.12383224124588617,
+      0.12221912231023718,
+      0.12187940027655625,
+      0.12068554668164835,
+      0.12047765658396047,
+      0.12033308406428593,
+      0.12033700997509607,
+      0.12003627483074258,
+      0.12004239411979187,
+      0.11970078781610582
+    ]
+  }
+}

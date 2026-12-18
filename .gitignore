@@ -1,3 +1,4 @@
+
 # Python bytecode & caches
 __pycache__/
 *.py[cod]
@@ -33,7 +34,6 @@ data/processed/
 
 # Trained model weights & experiment artifacts
 models/artifacts/
-artifacts/
 experiments/runs/
 !models/artifacts/.gitkeep
 !experiments/runs/.gitkeep
